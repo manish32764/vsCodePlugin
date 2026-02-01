@@ -1,0 +1,6 @@
+node_modules/ 
+out/ 
+webview-ui/build/ 
+.vscode-test/ 
+.vscode/ 
+*.log 
